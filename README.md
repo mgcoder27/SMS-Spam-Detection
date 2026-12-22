@@ -39,3 +39,9 @@ python -m streamlit run app.py
 Open the local URL printed by Streamlit, enter a message, and select **Predict**.
 
 In VS Code, you can also run **Terminal: Run Task** and choose **Run SMS Spam Classifier**.
+
+## Deploy to Render
+
+The repository includes a Render Blueprint in `render.yaml`. In the Render Dashboard, create a new Blueprint and select this GitHub repository on the `main` branch. Review the service configuration and apply it to build and deploy the app.
+
+The Blueprint installs the dependencies and NLTK data during the build, then starts Streamlit on Render's assigned port. It uses Render's free web service plan.
